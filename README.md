@@ -12,7 +12,7 @@ Better Stream Detection: Clear VLC vs browser guidance, multipart stream detecti
 Performance Improvements: Automatic port deduplication, better timeout handling, prevents hanging
 IP:PORT Format Support: Accept IP:PORT format (e.g., 192.168.1.1:85) to scan specific ports or ensure custom ports are checked
 Expanded Port Coverage: Added common alternative ports (81-89, 21-23, 1024-1030, etc.) for better camera detection
-🚀 Features
+# 🚀 Features
 ✔️ Scans all common CCTV ports
 ✔️ Detects exposed camera login pages
 ✔️ Checks if the device is a camera stream
@@ -39,7 +39,7 @@ Expanded Port Coverage: Added common alternative ports (81-89, 21-23, 1024-1030,
 ✔️ Multipart Stream Detection - Detects MJPEG streams (multipart/x-mixed-replace)
 ✔️ IP:PORT Format Support - Accept IP:PORT input to scan specific ports or ensure custom ports are checked
 
-📚 Supported Brands & Devices
+# 📚 Supported Brands & Devices
 Hikvision, Dahua, Axis, Sony, Bosch, Samsung, Panasonic, Vivotek, CP Plus, and most generic DVR/NVRs
 CP Plus DVRs (e.g., CP-UVR-0401E1-IC2) with custom ports
 Any device exposing RTSP, HTTP, RTMP, or MMS video streams
@@ -55,3 +55,27 @@ Credential testing has a 2-minute timeout to prevent hanging
 Service names help identify what's running on each port
 Use IP:PORT format if you know a specific port (e.g., 192.168.1.1:85) - ensures that port is scanned even if not in common ports list
 Custom ports are automatically included when using IP:PORT format
+
+# Usage Tips
+Enter the public IP address (or IP:PORT format) of the target device when prompted.
+
+Input Formats:
+
+192.168.1.1 - Scans all common CCTV ports
+192.168.1.1:85 - Scans all ports + ensures port 85 is checked (useful for custom ports)
+192.168.1.1:9000 - Scans all ports + ensures port 9000 is checked
+🔍 What It Does:
+1️⃣ Scans open ports (Common CCTV ports) with service name identification
+2️⃣ Checks if a camera is present
+3️⃣ If a camera is found, it:
+
+Searches for login pages
+Tests RTSP credentials (prioritized) and HTTP credentials
+Identifies camera brand & vulnerabilities
+Suggests RTSP URLs for detected brands
+Detects live streams (RTSP, RTMP, HTTP, MMS) with viewing instructions
+Provides location information with maps
+Shows service names and authentication types
+4️⃣ Provides manual search URLs for deeper investigation.
+
+# installation 
